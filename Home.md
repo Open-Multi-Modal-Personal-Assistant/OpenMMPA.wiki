@@ -1,1 +1,1 @@
-Welcome to the InspectorGadgetApp wiki!
+Technical Architecture and Design: https://deepwiki.com/Open-Multi-Modal-Personal-Assistant/OpenMMPA
